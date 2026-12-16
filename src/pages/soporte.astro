@@ -3,15 +3,15 @@ import SiteLayout from '@/layouts/SiteLayout.astro';
 import ContactForm from '@/components/ContactForm.astro';
 ---
 <SiteLayout title="Soporte" seoTitle="Soporte de MEDI lens" description="¿Tienes dudas o necesitas ayuda con MEDI lens? Contacta con nuestro equipo de soporte." schemaType="ContactPage">
-  <main class="contact-page contact-page-wide support-page">
+  <main id="main-content" class="contact-page contact-page-wide support-page">
     <section class="contact-copy" aria-labelledby="support-title">
-      <span class="page-eyebrow"><span class="icon-container page-eyebrow-icon"><i class="ph ph-lifebuoy" aria-hidden="true"></i></span> Estamos aquí para ayudarte</span>
+
       <h1 id="support-title">¿En qué podemos ayudarte?</h1>
       <p class="contact-lead">¿Tienes dudas, sugerencias o necesitas ayuda con la app?</p>
       <p>Cuéntanos qué ocurre y te responderemos lo antes posible. Tu consulta será gestionada de forma confidencial y personalizada.</p>
     </section>
     <section class="contact-form-panel" aria-labelledby="support-form-title">
-      <header><span class="page-eyebrow">Soporte de <span class="logo-colored">MEDI lens</span></span><h2 id="support-form-title">Envíanos tu consulta</h2><p>Todos los campos son obligatorios.</p></header>
+      <header><h2 id="support-form-title">Envíanos tu consulta</h2><p>Todos los campos son obligatorios.</p></header>
       <ContactForm
         name="support"
         successTitle="¡Gracias por tu mensaje!"

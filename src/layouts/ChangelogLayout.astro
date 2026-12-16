@@ -44,7 +44,7 @@ try {
   imageAlt={frontmatter.imageAlt}
   metaType={frontmatter.metaType}
 >
-  <main class:list={['document-main', pageHeadings.length > 0 && 'changelog-main-with-toc']}>
+  <main id="main-content" class:list={['document-main', pageHeadings.length > 0 && 'changelog-main-with-toc']}>
     {pageHeadings.length > 0 && (
       <>
       <aside class="changelog-toc-desktop" aria-label="Contenido de página">
