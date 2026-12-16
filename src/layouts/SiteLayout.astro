@@ -154,6 +154,7 @@ const isProduction = import.meta.env.PROD;
     </script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
     <SiteHeader />
     <slot />
     <PrivacyConsent analyticsSrc={isProduction ? umamiScriptUrl : ''} />

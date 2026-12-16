@@ -209,6 +209,15 @@ menuButton?.addEventListener('click', () => {
   }
 });
 
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && menuButton?.getAttribute('aria-expanded') === 'true') {
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-label', 'Abrir menú');
+    navigation?.classList.remove('is-open');
+    menuButton.focus();
+  }
+});
+
 navigation?.addEventListener('click', (event) => {
   if (event.target.closest('a') && window.matchMedia('(max-width: 959px)').matches) {
     menuButton?.setAttribute('aria-expanded', 'false');
